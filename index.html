@@ -1,13 +1,31 @@
-<button type="button" id="play">Play Radio</button>
+<html>
+<head>
+    <title>Scuffed Radio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to Scuffed Radio</h1>
+    <p>Enjoy our curated selection of music and shows!</p>
+   
+    <button type="button" id="play">Play Radio</button>
 
-<iframe id="player" width="560" height="315"
+    <iframe id="player" width="560" height="315"
     title="YouTube video player" frameborder="0"
     allow="autoplay; encrypted-media; picture-in-picture"
     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<script>
+    <script>
   document.getElementById('play').addEventListener('click', () => {
     document.getElementById('player').src =
       'https://www.youtube-nocookie.com/embed/videoseries?list=PLNAJVFRm9hRU&autoplay=1';
   });
-</script>
+    </script>
+        <h2>Playlist</h2>
+        <ul>
+            <li>Song 1 - Artist A</li>
+            <li>Song 2 - Artist B</li>
+            <li>Song 3 - Artist C</li>
+        </ul>
+    </div>
+</body>
+</html>
